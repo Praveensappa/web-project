@@ -1,0 +1,9 @@
+#title {
+  color: red;
+}
+.head {
+  color: blue;
+}
+#click:hover {
+  background-color: yellow;
+}
